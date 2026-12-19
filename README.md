@@ -1,4 +1,4 @@
-# SAM-BO: Bayesian Optimization for Sharpness-Aware Minimization via PAC-Bayesian Generalization Proxies
+# SAM-BO: Bayesian Optimization for Sharpness-Aware Minimization
 A framework that automatically selects the perturbation radius (rho) of SAM-family optimizers via PAC-Bayes proxy objective and Bayesian Optimization.
 
 ## Motivation and Contribution
